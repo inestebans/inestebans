@@ -30,7 +30,7 @@ I am currently building a multidisciplinary professional portfolio and seeking i
 
 ## Featured Projects
 
-### 01. Olist — E-commerce Business Intelligence & Strategic Analysis
+### 01. [Olist — E-commerce Business Intelligence & Strategic Analysis](https://github.com/inestebans/olist-business-intelligence)
 
 An end-to-end business intelligence project analyzing approximately 100,000 e-commerce orders through Excel, PostgreSQL and Power BI.
 
